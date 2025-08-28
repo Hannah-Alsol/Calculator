@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculator</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+        font-family:Georgia, 'Times New Roman', Times, serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-color: rgb(240, 192, 200);
+        background: linear-gradient(45deg, #d63384, #f392b7);
+    }
+    .calculator {
+        background-color: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        width: 320px;
+        text-align: center;
+    }
+    .display {
+        width: 100%;
+        height: 50px;
+        margin-bottom: 10px;
+        text-align: right;
+        font-size: 1.5rem;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        text-align: center;
+        background-color: #f0f0f0;
+        box-shadow: inset 0 4px 8px rgba(255, 204, 224, 0.4);
+    }
+    button {
+        width: 22%;
+        height: 50px;
+        margin: 1%;
+        font-size: 1.2rem;
+        border: none;
+        border-radius: 5px;
+        background-color: #ff85b3;
+        color: white;
+        cursor: pointer;
+        transition: background-color 0.3s;
+    }
+    button:hover {
+        background-color: #ff4c81;
+    }
+    h1 {
+        text-align: center;
+        margin-bottom: 10px;
+        margin-top: -20px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        background-color: linear-gradient(45deg, #d63384, #ff85b3);
+        -webkit-background-clip: text;
+        background-clip: text;
+        text-shadow: 4px 4px 4px #7c2e55;
+
+    }
+    #keyboard {
+        height: 400px;
+    }
+    .operator, .number, .empty {
+        width: 50px;
+        height: 50px;
+        margin: 15px;
+        float: left;
+        border-radius: 50%;
+        font-weight: bold;
+        font-size: 15px;
+    }
+    .number, .empty {
+        background-color: #eaedef;
+    }
+    .number, .operator{
+        cursor: pointer;
+    }
+    .operator:active, .number:active {
+        font-size: 13px;
+    }
+    .operator:focus, .number:focus {
+        outline: 0;
+    }
+    .operator:hover {
+        background: #ffa8c5;
+    }
+    #Calc {
+        text-align: center;
+        position: relative;
+        top: -320px;
+        right: -780px;
+    }
+.calculator {
+    position: relative;
+    top: -65px;
+    left: -840px;
+}
+  </style>
+  </head>
+<body>
+    <div id="Calc">
+<h1>My Own Calculator</h1>
+</div>
+  <div class="container-fluid text-center mb-3">
+    </div>
+    <br>
+    <br>
+    <div class="calculator">
+        <input type="text" class="display" disabled>
+        <div class="buttons">
+            <button class="buttons" id="number">9</button>
+            <button class="buttons" id="number">8</button>
+            <button class="buttons" id="number">7</button>
+            <button class="buttons" id="number">6</button>  
+            <button class="buttons" id="number">5</button>
+            <button class="buttons" id="number">4</button>
+            <button class="buttons" id="number">3</button>
+            <button class="buttons" id="number">2</button>
+            <button class="buttons" id="number">1</button>
+            <button class="buttons" id="number">0</button>
+            <button class="button" id="operator">+</button>
+            <button class="button" id="operator">-</button>
+            <button class="button" id="operator">*</button>
+            <button class="button" id="operator">/</button>
+            <button class="button" id="operator">=</button>
+            <button class="button" id="operator">C</button>
+        </div>
+    </div>
+    </body>
+    </html> 
